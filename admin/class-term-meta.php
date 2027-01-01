@@ -64,7 +64,9 @@ final class Term_Meta {
 	}
 
 	public static function picker( $name, $id ) {
-		$limit = Config::settings()['limit'];
+		$field_name = (string) $name;
+		$image_id   = absint( $id );
+		$limit      = Config::settings()['limit'];
 		require Config::path( 'admin/views/image-picker.php' );
 	}
 

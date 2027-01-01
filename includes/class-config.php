@@ -7,7 +7,7 @@ final class Config {
 	public const NAME = 'TermSnap';
 	public const SLUG = 'termsnap';
 	public const PREFIX = 'ts_';
-	public const VERSION = '1.0.11';
+	public const VERSION = '1.0.12';
 	public const IMAGE_SHORTCODE = self::SLUG . '_image';
 	public const SHORTCODE = self::SLUG . '_grid';
 	public const META_KEY = self::PREFIX . 'term_image_id';
@@ -20,6 +20,13 @@ final class Config {
 
 	public static function url( $path = '' ) {
 		return plugins_url( ltrim( $path, '/' ), self::path( self::SLUG . '.php' ) );
+	}
+
+	public static function asset_url( $path ) {
+		if ( ! defined( 'SCRIPT_DEBUG' ) || ! SCRIPT_DEBUG ) {
+			$path = preg_replace( '/[.](css|js)$/', '.min.$1', $path );
+		}
+		return self::url( $path );
 	}
 
 	public static function settings() {

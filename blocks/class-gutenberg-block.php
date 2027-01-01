@@ -19,7 +19,7 @@ final class Gutenberg_Block {
 		foreach ( Renderer::CONTROLS as $key => $range ) {
 			$attributes[ $key ] = array( 'type' => 'integer', 'default' => $range[0] );
 		}
-		wp_register_script( $handle, Config::url( 'blocks/block.js' ), array( 'wp-api-fetch', 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-server-side-render' ), Config::VERSION, true );
+		wp_register_script( $handle, Config::asset_url( 'blocks/block.js' ), array( 'wp-api-fetch', 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-server-side-render' ), Config::VERSION, true );
 		$data = array(
 			'apiVersion' => version_compare( get_bloginfo( 'version' ), '6.3', '>=' ) ? 3 : 2,
 			'name' => $name,

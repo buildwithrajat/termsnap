@@ -40,15 +40,15 @@ final class Settings_Page {
 		$screen = get_current_screen();
 		$tax = $screen->taxonomy ?? '';
 		if ( 'edit-tags.php' === $hook && isset( Config::enabled()[ $tax ] ) ) {
-			wp_enqueue_script( Config::SLUG . '-copy', Config::url( 'assets/js/copy.js' ), array(), Config::VERSION, true );
-			wp_enqueue_style( Config::SLUG . '-admin', Config::url( 'assets/css/admin.css' ), array(), Config::VERSION );
+			wp_enqueue_script( Config::SLUG . '-copy', Config::asset_url( 'assets/js/copy.js' ), array(), Config::VERSION, true );
+			wp_enqueue_style( Config::SLUG . '-admin', Config::asset_url( 'assets/css/admin.css' ), array(), Config::VERSION );
 		}
 		if ( 'settings_page_' . Config::SLUG !== $hook && ( ! isset( Config::enabled()[ $tax ] ) || Term_Meta::native( $tax ) ) ) {
 			return;
 		}
 		wp_enqueue_media();
-		wp_enqueue_style( Config::SLUG . '-admin', Config::url( 'assets/css/admin.css' ), array(), Config::VERSION );
-		wp_enqueue_script( Config::SLUG . '-admin', Config::url( 'assets/js/admin.js' ), array( 'media-editor' ), Config::VERSION, true );
+		wp_enqueue_style( Config::SLUG . '-admin', Config::asset_url( 'assets/css/admin.css' ), array(), Config::VERSION );
+		wp_enqueue_script( Config::SLUG . '-admin', Config::asset_url( 'assets/js/admin.js' ), array( 'media-editor' ), Config::VERSION, true );
 	}
 
 	public function page() {

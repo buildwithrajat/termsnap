@@ -4,7 +4,7 @@ Tags: taxonomy, categories, term images, grid, shortcode
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.11
+Stable tag: 1.0.12
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -92,6 +92,10 @@ In Elementor, insert TermSnap Term Image, select the taxonomy and search for a t
 Choose an image size, toggle the title and link, then use Style for responsive layout, image effects and title typography.
 
 == Changelog ==
+
+= 1.0.12 =
+* Load smaller styles and scripts by default and use readable files with SCRIPT_DEBUG.
+* Add plugin and author links and make image picker inputs and optional uninstall cleanup explicit.
 
 = 1.0.11 =
 * Add a single term image widget for Elementor and a How to use section in Settings.

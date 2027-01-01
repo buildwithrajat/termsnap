@@ -54,7 +54,7 @@ final class Plugin {
 	}
 
 	public function register() {
-		wp_register_style( Config::SLUG, Config::url( 'assets/css/frontend.css' ), array(), Config::VERSION );
+		wp_register_style( Config::SLUG, Config::asset_url( 'assets/css/frontend.css' ), array(), Config::VERSION );
 		Shortcode::register();
 		Gutenberg_Block::register();
 		Term_Image::register();

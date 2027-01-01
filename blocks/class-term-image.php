@@ -37,7 +37,7 @@ final class Term_Image {
 			'empty'      => __( 'Check the selected term and assign a term or fallback image.', 'termsnap' ),
 			'error'      => __( 'Could not load terms. Check your permissions or try again.', 'termsnap' ),
 		);
-		wp_register_script( $handle, Config::url( 'blocks/term-image.js' ), array( 'wp-api-fetch', 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-server-side-render' ), Config::VERSION, true );
+		wp_register_script( $handle, Config::asset_url( 'blocks/term-image.js' ), array( 'wp-api-fetch', 'wp-blocks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-server-side-render' ), Config::VERSION, true );
 		wp_add_inline_script( $handle, 'window.termSnapImage=' . wp_json_encode( $data, JSON_HEX_TAG ) . ';', 'before' );
 		register_block_type( $name, array(
 			'api_version'     => $api,

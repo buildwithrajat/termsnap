@@ -40,3 +40,11 @@ See the [WordPress readme](readme.txt) for named templates, shortcode options, a
 ## License
 
 [GPL v2 or later](LICENSE.txt)
+
+## Rebuilding styles and scripts
+
+Run this from the plugin directory after editing CSS or JavaScript. WordPress loads the readable sources when SCRIPT_DEBUG is enabled.
+
+```sh
+npx --yes esbuild@0.25.12 assets/css/admin.css assets/css/frontend.css assets/js/admin.js assets/js/copy.js blocks/block.js blocks/term-image.js --minify --outdir=. --out-extension:.js=.min.js --out-extension:.css=.min.css
+```

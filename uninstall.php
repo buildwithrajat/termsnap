@@ -1,9 +1,10 @@
 <?php
-use TermSnap\Core\Config;
+if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
+	exit;
+}
 
-defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
-require_once __DIR__ . '/includes/class-config.php';
-
-if ( Config::settings()['cleanup'] ) {
-	delete_option( Config::OPTION_KEY );
+// Preserve media and term assignments even when settings cleanup is enabled.
+$termsnap_settings = get_option( 'termsnap_settings', array() );
+if ( ! empty( $termsnap_settings['cleanup'] ) ) {
+	delete_option( 'termsnap_settings' );
 }
