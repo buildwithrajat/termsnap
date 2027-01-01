@@ -7,7 +7,7 @@ final class Config {
 	public const NAME = 'TermSnap';
 	public const SLUG = 'termsnap';
 	public const PREFIX = 'ts_';
-	public const VERSION = '1.0.12';
+	public const VERSION = '1.0.13';
 	public const IMAGE_SHORTCODE = self::SLUG . '_image';
 	public const SHORTCODE = self::SLUG . '_grid';
 	public const META_KEY = self::PREFIX . 'term_image_id';

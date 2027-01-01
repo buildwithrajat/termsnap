@@ -3,11 +3,11 @@
  * Plugin Name: TermSnap – Taxonomy Images & Grids
  * Plugin URI: https://github.com/buildwithrajat/termsnap
  * Description: Add images to taxonomy terms and display responsive term grids.
- * Version: 1.0.12
+ * Version: 1.0.13
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * License: GPLv2 or later
- * Author: rajat005
+ * Author: Rajat Dhiman
  * Author URI: https://profiles.wordpress.org/rajat005/
  * Text Domain: termsnap
  */
