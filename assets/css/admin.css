@@ -1,0 +1,167 @@
+.termsnap-picker img { display: block; max-width: 120px; height: auto; margin-bottom: 8px; }
+.termsnap-picker .termsnap-remove { margin: 0 10px; vertical-align: middle; }
+.column-ts_term_image_id { width: 72px; }
+.termsnap-settings {
+	--ts-accent: #5038be;
+	--ts-border: #dce0eb;
+	--ts-ink: #202841;
+	max-width: 1100px;
+	color: var(--ts-ink);
+	font-size: 14px;
+}
+.termsnap-settings h1 {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 24px 0;
+	padding: 0;
+	font-size: 26px;
+	font-weight: 650;
+	color: var(--ts-ink);
+}
+.termsnap-settings .dashicons {
+	display: grid;
+	place-items: center;
+	flex: none;
+	width: 40px;
+	height: 40px;
+	border-radius: 12px;
+	background: #eeebff;
+	color: var(--ts-accent);
+}
+.termsnap-settings h1 .dashicons {
+	background: linear-gradient(130deg, #7158ed, #432aaa);
+	color: white;
+	box-shadow: 0 4px 9px #4430a329;
+}
+.termsnap-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1.7fr) minmax(290px, 1fr);
+	gap: 20px;
+}
+.termsnap-panel, .termsnap-settings footer {
+	background: white;
+	border: 1px solid var(--ts-border);
+	border-radius: 16px;
+	padding: 24px;
+	box-shadow: 0 3px 8px #18214306;
+}
+.termsnap-panel h2 { margin: 0; font-size: 19px; line-height: 1.4; color: inherit; }
+.termsnap-panel h3 { margin: 22px 0 8px; font-size: 14px; color: inherit; }
+.termsnap-panel p { margin: 6px 0 16px; color: #58647b; font-size: 14px; }
+.termsnap-panel p:last-child { margin-bottom: 0; }
+.termsnap-panel input[type="search"] { width: 100%; min-height: 40px; border-radius: 8px; }
+.termsnap-choice {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin-top: 12px;
+	padding: 16px;
+	border: 1px solid var(--ts-border);
+	border-radius: 12px;
+}
+.termsnap-choice[hidden] { display: none; }
+.termsnap-choice:has(:checked) { border-color: #c6bdfa; background: #f8f7ff; }
+.termsnap-choice:hover { border-color: var(--ts-accent); }
+.termsnap-details { flex: 1; overflow-wrap: anywhere; line-height: 1.6; }
+.termsnap-details strong { font-size: 15px; }
+.termsnap-details code { font-size: 12px; color: #535c74; border-radius: 4px; background: #eceef5; }
+.termsnap-reference { display: block; margin-top: 3px; color: #536079; font-size: 13px; }
+.termsnap-choice input[type="checkbox"] {
+	appearance: none;
+	flex: none;
+	margin: 0;
+	width: 42px;
+	height: 24px;
+	background: #758097;
+	border: 0;
+	border-radius: 24px;
+	box-shadow: none;
+}
+.termsnap-choice input[type="checkbox"]:checked { background: var(--ts-accent); }
+.termsnap-choice input[type="checkbox"]::before {
+	content: "";
+	display: block;
+	float: none;
+	width: 18px;
+	height: 18px;
+	margin: 3px;
+	background: white;
+	border-radius: 50%;
+}
+.termsnap-choice input[type="checkbox"]:checked::before { margin-inline-start: 21px; }
+.termsnap-choice input:focus-visible { outline: 2px solid var(--ts-accent); outline-offset: 3px; }
+.termsnap-panel .termsnap-picker {
+	text-align: center;
+	background: #f8f9fd;
+	border: 1px dashed #bbc2d8;
+	border-radius: 12px;
+	padding: 16px;
+}
+.termsnap-panel .termsnap-picker img { margin: 0 auto 12px; border-radius: 8px; }
+.termsnap-panel .termsnap-select.button { color: var(--ts-accent); border-color: currentColor; background: white; border-radius: 7px; }
+#termsnap-limit { width: 110px; min-height: 36px; border-radius: 7px; }
+.termsnap-settings footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-top: 20px;
+	padding-block: 16px;
+}
+.termsnap-settings .button-primary {
+	background: var(--ts-accent);
+	border-color: var(--ts-accent);
+	border-radius: 8px;
+	font-weight: 600;
+	padding: 4px 20px;
+}
+.termsnap-settings .button-primary:hover { background: #39249b; }
+@media (max-width: 960px) {
+	.termsnap-layout { grid-template-columns: 1fr; }
+	.termsnap-panel, .termsnap-settings footer { padding: 16px; }
+	.termsnap-choice { gap: 10px; padding: 12px; }
+}
+@media (forced-colors: active) {
+	.termsnap-choice input[type="checkbox"] { appearance: auto; }
+	.termsnap-choice input[type="checkbox"]::before { display: none; }
+}
+
+.termsnap-copy {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 5px;
+}
+.termsnap-copy input[readonly] {
+	font: 12px monospace;
+	flex: 1 1 155px;
+	width: 0;
+	min-width: 0;
+	padding: 5px 7px;
+	color: #322583;
+	background: #f6f5ff;
+	border: 1px solid #d8d2f6;
+	border-radius: 5px;
+}
+.termsnap-copy [role="status"] { flex-basis: 100%; color: #236440; }
+.termsnap-copy [role="status"]:empty { flex-basis: 0; }
+@media (min-width: 783px) {
+	.wp-list-table .column-termsnap_image { width: 24%; }
+}
+
+.termsnap-settings .termsnap-picker > div:empty {
+	width: 120px;
+	height: 90px;
+	margin: 0 auto 12px;
+	border-radius: 8px;
+	background: url("../placeholder.svg") center / cover;
+}
+
+.termsnap-guide { margin-top: 20px; }
+.termsnap-guide details { border-top: 1px solid var(--ts-border); }
+.termsnap-guide summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
+.termsnap-guide summary::marker { color: var(--ts-accent); }
+.termsnap-guide details[open] { padding-bottom: 14px; }
+.termsnap-guide code { display: block; overflow-wrap: anywhere; margin: 6px 0; padding: 10px; border-radius: 6px; }
